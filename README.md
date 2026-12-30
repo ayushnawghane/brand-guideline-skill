@@ -55,4 +55,6 @@ The full KHATTA output is in [`examples/khatta`](examples/khatta).
 
 Made by [Ayush Nawghane](https://github.com/ayushnawghane) ([@ayush.nawghane.dev](https://www.instagram.com/ayush.nawghane.dev/)). The idea came from a moodboard-to-brand prompt shared online; the skill, checks and script here were written from scratch.
 
+If it saves you time, a [star](https://github.com/ayushnawghane/brand-guideline-skill) helps other people find it. Want to support my work? Get it on [Agensi](https://www.agensi.io/skills/brand-guideline).
+
 MIT licence.
