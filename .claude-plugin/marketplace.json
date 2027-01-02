@@ -1,0 +1,28 @@
+{
+  "name": "brand-guideline-skill",
+  "owner": {
+    "name": "Ayush Nawghane",
+    "url": "https://github.com/ayushnawghane"
+  },
+  "metadata": {
+    "description": "Turn 5-10 moodboard photos (or a folder, PDF, or website) into a complete HTML and PDF brand guideline with measured colors, WCAG contrast checks, typography, voice, and rules.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-guideline",
+      "source": "./",
+      "description": "Turn 5-10 moodboard photos (or a folder, PDF, or website) into a complete HTML and PDF brand guideline with measured colors, WCAG contrast checks, typography, voice, and rules.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": [
+        "brand-guideline",
+        "brand-book",
+        "branding",
+        "moodboard",
+        "wcag",
+        "design-system"
+      ]
+    }
+  ]
+}

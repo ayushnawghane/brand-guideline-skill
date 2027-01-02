@@ -15,6 +15,14 @@ npx skills add ayushnawghane/brand-guideline-skill
 # or: bunx skills add ayushnawghane/brand-guideline-skill
 ```
 
+Or directly inside Claude Code (2.1.275+):
+
+```
+/plugin install brand-guideline --marketplace ayushnawghane/brand-guideline-skill
+```
+
+**Live demo:** [Open the 14-page KHATTA brand guideline](https://ayushnawghane.github.io/brand-guideline-skill/) ([PDF](https://ayushnawghane.github.io/brand-guideline-skill/brand-guideline.pdf))
+
 Or copy it by hand:
 
 ```bash
