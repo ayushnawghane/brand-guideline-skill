@@ -1,5 +1,7 @@
 # Brand Guideline: a Claude skill
 
+[![Listed on Claude Code Marketplace](https://www.claudemarketplace.net/badge/listed.svg)](https://www.claudemarketplace.net/skills/brand-guideline)
+
 Give Claude a few photos you like. Get back a full brand guideline: colours, fonts, voice, logo rules, layouts and mock-ups, as a finished HTML page and PDF.
 
 ![Six moodboard photos next to pages of the finished guideline](examples/khatta/preview.jpg)
